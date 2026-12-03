@@ -1,0 +1,8 @@
+{
+  "name": "PathBloom",
+  "description": "Discover your path. Build your future. An AI-powered career discovery, learning roadmap, skill building, and opportunity ecosystem for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
